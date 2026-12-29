@@ -1,2 +1,4 @@
 # assignment-1-
-prime minister 
+prime minister
+home town 
+college
